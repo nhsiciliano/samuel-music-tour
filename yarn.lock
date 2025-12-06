@@ -2145,6 +2145,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_abandoned-checkouts@npm:1.0.53":
+  version: 1.0.53
+  resolution: "@wix/auto_sdk_ecom_abandoned-checkouts@npm:1.0.53"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 45a522bc381bf2bc8e3cd17c888d5a0126db338d1cb6561adcd4379852e6c1bdbe3b3d5e288e5ea80bf126e40f37145a94253cf369f0e7a50cc14c71b01a91a1
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_additional-fees@npm:1.0.29":
   version: 1.0.29
   resolution: "@wix/auto_sdk_ecom_additional-fees@npm:1.0.29"
@@ -2152,6 +2162,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: c0f690c43d74fb6258f6ddf972d22d5480e12b1640e1da81222ec7fdbaf9c4fb2562f7b185182bd4cccd04aa9afab56a313e862ab5bded9ff0633d4f16195dd6
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_additional-fees@npm:1.0.36":
+  version: 1.0.36
+  resolution: "@wix/auto_sdk_ecom_additional-fees@npm:1.0.36"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 26ff35a92843bc3a8659ef561306e6d56afe0c688be2e49408679a243e7a15012a4e3e7470057d39d5ec4bc4b2b2874867d2b01364e23b5c2669569d49204320
   languageName: node
   linkType: hard
 
@@ -2165,6 +2185,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_back-in-stock-notifications@npm:1.0.44":
+  version: 1.0.44
+  resolution: "@wix/auto_sdk_ecom_back-in-stock-notifications@npm:1.0.44"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 8fd476e189725a88bc71aa4c419a9cb70bd44fd875599fd3e13f9af9e7e8814cf8e2f2b5eee3563566c67f260f52bd3f3d0f7e0a34f8b5d3abfba802c0cf733e
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_back-in-stock-settings@npm:1.0.28":
   version: 1.0.28
   resolution: "@wix/auto_sdk_ecom_back-in-stock-settings@npm:1.0.28"
@@ -2175,6 +2205,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_back-in-stock-settings@npm:1.0.35":
+  version: 1.0.35
+  resolution: "@wix/auto_sdk_ecom_back-in-stock-settings@npm:1.0.35"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: c2a180d96ece8d0d5752630152de10518b6e766e42f87c6b9cf5a4e8261594dd8c31567ce8b646c38796027caa4176f627159ce39269ff444c27c6b80c4acf27
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_cart-v-2@npm:1.0.30":
   version: 1.0.30
   resolution: "@wix/auto_sdk_ecom_cart-v-2@npm:1.0.30"
@@ -2182,6 +2222,26 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: f6cb934190e760b4318c206b4e97947e00becd3ebd362b9204731b8d18e233ca4630016839e569104bb86e95d779d3cc3813399d943f31cc602704efbbfeff32
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_cart-v-2@npm:1.0.50":
+  version: 1.0.50
+  resolution: "@wix/auto_sdk_ecom_cart-v-2@npm:1.0.50"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 653631db9bea3a8f8dd1a1a54d317f70c4d40d7eebdb9ba45aed3f36a9dc779d09fa80e73d57baafce4cfe5de8de2074fbab2acd327df8f7b3238608d54b6ce2
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_cart@npm:1.0.103":
+  version: 1.0.103
+  resolution: "@wix/auto_sdk_ecom_cart@npm:1.0.103"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 77d4005ec9252d9f848735ac4c2eddb425fc82993cad2aa97d81a1d9a0a6d6a5efe28664e6e7a6a369d87216db22f0d3b1b88e325513344c4b08f77fce5abbe9
   languageName: node
   linkType: hard
 
@@ -2205,6 +2265,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_catalog@npm:1.0.44":
+  version: 1.0.44
+  resolution: "@wix/auto_sdk_ecom_catalog@npm:1.0.44"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 3681314f6d2fe2265cbf95d3c3892119baf4a138c68b900ef2b10ee6ae0e38462b67d56e8b6ac209fda85a6881a367f8209c1abd979985868d67e11883bf0732
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_checkout-content@npm:1.0.23":
   version: 1.0.23
   resolution: "@wix/auto_sdk_ecom_checkout-content@npm:1.0.23"
@@ -2212,6 +2282,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: a9a9acbc4605121047bb01e73779a1e0359f2c73c38041130b0d972eb1d0d993b4c6d1c58dceb4e0b2c4a7d62a71e26522a11b94a66cbf8be2c8acf776f3b52f
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_checkout-content@npm:1.0.30":
+  version: 1.0.30
+  resolution: "@wix/auto_sdk_ecom_checkout-content@npm:1.0.30"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 45f96bd55990edb4282975dec0bef0ba81be17d50699ba60a3a933cbe69bd01dec1ba92b79acccedf1c2666702ce84b9bf8da6aa48e147e2ce49f6a24ef24c53
   languageName: node
   linkType: hard
 
@@ -2225,6 +2305,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_checkout-settings@npm:1.0.43":
+  version: 1.0.43
+  resolution: "@wix/auto_sdk_ecom_checkout-settings@npm:1.0.43"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 91bf60796a9a4f2aa8bb40d36d8efe2a4f94ef08d5ef2e8acbe0c62a4a02f8f8b9652d41b80dc4533a21b7ff45552a3ef2087fd6597bb41a896d1df9b380cae9
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_checkout-templates@npm:1.0.71":
   version: 1.0.71
   resolution: "@wix/auto_sdk_ecom_checkout-templates@npm:1.0.71"
@@ -2232,6 +2322,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: e3c131962f95fab2087f813fcbb7a37df8b29bf6c1a213c1badb964f26f41016b022754250a04efd46735dde465624e964ad7753eece42c83285479c7d98e4ae
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_checkout-templates@npm:1.0.82":
+  version: 1.0.82
+  resolution: "@wix/auto_sdk_ecom_checkout-templates@npm:1.0.82"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 0018c7eaa92aead59a58ad162d323de5a5c796d10d7515b8098c62b01a3f5cf274d3d1d7a2f187f9053b2647c0ab4aabda496538f02b09f07d312bd07a2559a7
   languageName: node
   linkType: hard
 
@@ -2245,6 +2345,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_checkout@npm:1.0.96":
+  version: 1.0.96
+  resolution: "@wix/auto_sdk_ecom_checkout@npm:1.0.96"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 7e2a223bc81343805cb96ccd5b6976060ab638e88d0cae9d0d3e33f4c4e546f2fedb3fd372ac4517140a8d421db2eef2a821f184119efd23b6b07c03e868e60a
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_currencies@npm:1.0.23":
   version: 1.0.23
   resolution: "@wix/auto_sdk_ecom_currencies@npm:1.0.23"
@@ -2255,6 +2365,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_currencies@npm:1.0.29":
+  version: 1.0.29
+  resolution: "@wix/auto_sdk_ecom_currencies@npm:1.0.29"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 8ac7d25fc266666164377be7c189f2effe9a13687aa13e47ec10a986283368582091f6dd4e30c2868c4ceafb7bb0eae88e514934b0a950dc2f19f92bb44df56e
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_current-cart-v-2@npm:1.0.30":
   version: 1.0.30
   resolution: "@wix/auto_sdk_ecom_current-cart-v-2@npm:1.0.30"
@@ -2262,6 +2382,26 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: 16a8fc51389439e69d4da82fc0efb096f2c36bf1222ed7c29cd30743031874c27d7d2f0e682d6e1d48fb5897ef3d568cbc867b0bf6fcdf04bfb6e43138e23178
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_current-cart-v-2@npm:1.0.50":
+  version: 1.0.50
+  resolution: "@wix/auto_sdk_ecom_current-cart-v-2@npm:1.0.50"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 05dd29aa3a57ea806abfa5aad580bbeb5a6f6fc59477046381478a663f7ba1eb1ab138790ef96eae022ff40405b4a33e0bca9de7ca2bfb4a50be53a5512878f5
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_current-cart@npm:1.0.104":
+  version: 1.0.104
+  resolution: "@wix/auto_sdk_ecom_current-cart@npm:1.0.104"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 7eabc9c856779c59750b7d5fbb29d496ede98a3b2cb10626844da021f2ea123cc8c7a80304e226507943f0d9f966eb1462cfb8ad294117a34d786fe124164a1c
   languageName: node
   linkType: hard
 
@@ -2285,6 +2425,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_custom-triggers@npm:1.0.29":
+  version: 1.0.29
+  resolution: "@wix/auto_sdk_ecom_custom-triggers@npm:1.0.29"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: d0cd39c0891f2f0a21543dbd094dbbdd69cc8851c42f5549425ead779db2e2834027a8899770223eb507c70a97d7ac494d8e807edebdcac84f6c411f80c863d3
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_delivery-profile@npm:1.0.71":
   version: 1.0.71
   resolution: "@wix/auto_sdk_ecom_delivery-profile@npm:1.0.71"
@@ -2292,6 +2442,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: 201b8a51d02741a0db14ecd8ae27e642c2a32b5ff4013c7d948840e11ae0ab79a93cee522f642228b23b6d36f27af1de249fec2df464621d1bf60da175b2fcb9
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_delivery-profile@npm:1.0.85":
+  version: 1.0.85
+  resolution: "@wix/auto_sdk_ecom_delivery-profile@npm:1.0.85"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: a4507ee12c4d1b83235d73350c2125057300026396f761eabfe60a3975d9a33d6e0bcb1aca1e318f0aedf8b41744e6926c35476850845de2a44810bedfe75c28
   languageName: node
   linkType: hard
 
@@ -2305,6 +2465,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_delivery-solutions@npm:1.0.45":
+  version: 1.0.45
+  resolution: "@wix/auto_sdk_ecom_delivery-solutions@npm:1.0.45"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 1703241306fa2d3e15921b8c6a3f5aa43498752ad89911307ac6ad25bb1d7741fe6cccd9aa8d0388ba6494fc41508841825777180ba61d6b2c654f70a9399ce8
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_discount-rules@npm:1.0.49":
   version: 1.0.49
   resolution: "@wix/auto_sdk_ecom_discount-rules@npm:1.0.49"
@@ -2312,6 +2482,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: b0b497885e2ece77eaa7daa2f12e3a391ce61a5db4e7fbf5240741a2863e3fcda84f244a73971de185861b86bd6944418f32b33f90497206f8e8b45198affec4
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_discount-rules@npm:1.0.59":
+  version: 1.0.59
+  resolution: "@wix/auto_sdk_ecom_discount-rules@npm:1.0.59"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: db354a699840891a6b3f8d45b9d2d81146fd14fd8c47072507ce2602b995610124d86b6a46dcd6407517248b229c8489cd33bec5eeb47c4106d7ec8bd0daa9fb
   languageName: node
   linkType: hard
 
@@ -2325,6 +2505,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_discounts-custom-trigger@npm:1.0.35":
+  version: 1.0.35
+  resolution: "@wix/auto_sdk_ecom_discounts-custom-trigger@npm:1.0.35"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 1bff388938f2004dd89c667bd92e0b0621511ddd700d265eeb725ab7e6dd62bbb406cd5bf6009e6a4e76664ca9f9d1c4f41cb72383f93f7b2567c6c9ca4a4da3
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_discounts@npm:1.0.19":
   version: 1.0.19
   resolution: "@wix/auto_sdk_ecom_discounts@npm:1.0.19"
@@ -2332,6 +2522,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: dbc59b9bb07f4cc650132b45ef51d12785a02564e73e3e1c9015fd65153f3adfda301a6662fb73f024983df12426fb01bfdc4424bb9c6863ea68823722ac17ea
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_discounts@npm:1.0.26":
+  version: 1.0.26
+  resolution: "@wix/auto_sdk_ecom_discounts@npm:1.0.26"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: fc99a8522d7620e4eb40ee3672017c3cc87fbd2e10194e7bf8917006c81f88042ca2945d79c366f38bbf140e0d29345ff6178dff188330254b51596ab400e1a9
   languageName: node
   linkType: hard
 
@@ -2345,6 +2545,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_draft-orders@npm:1.0.91":
+  version: 1.0.91
+  resolution: "@wix/auto_sdk_ecom_draft-orders@npm:1.0.91"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 58386ba768795ec84019199405bbfe65792a679426f7317ee951d46efff98e3582d57a69236f5c63ff40957a4c19649f88dddf35ccff2ff8529cdc9bf8b728a5
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_gift-vouchers-provider@npm:1.0.19":
   version: 1.0.19
   resolution: "@wix/auto_sdk_ecom_gift-vouchers-provider@npm:1.0.19"
@@ -2355,6 +2565,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_gift-vouchers-provider@npm:1.0.27":
+  version: 1.0.27
+  resolution: "@wix/auto_sdk_ecom_gift-vouchers-provider@npm:1.0.27"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: a2710d74c24bee101071070254c9c5b841bbb4a6bc034dbe3e258969fac8e2ee1687bd6c59f5e1e7b6cde1169e8184183afc5f66be53e20fd00c2115765666ef
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_gift-vouchers@npm:1.0.27":
   version: 1.0.27
   resolution: "@wix/auto_sdk_ecom_gift-vouchers@npm:1.0.27"
@@ -2362,6 +2582,26 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: 994a34cc5257593745cb09003369283a438542fd297a59e762187fd502509aabb5e8d1cf937676c07c4db08b8be278616f2f3cad0df6bc7d560276f05ebd82d8
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_gift-vouchers@npm:1.0.36":
+  version: 1.0.36
+  resolution: "@wix/auto_sdk_ecom_gift-vouchers@npm:1.0.36"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 14963ffd2ac5135a8de976c1b93987d0899390fcfd6a70de25dbccd38edf89a7be64d6b65836788f1fc1095320ab942ff8c2e7b53e4936ff4d8c205dfaefb4f0
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_inventory@npm:1.0.16":
+  version: 1.0.16
+  resolution: "@wix/auto_sdk_ecom_inventory@npm:1.0.16"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 193d903f1116a3bfafd4fe9770923e38501644ace7829eee801e0d023320531f56114766aaa1e1cb6e6dc2a4b82a6a76f4463403aadc546faf98d15ec08faa24
   languageName: node
   linkType: hard
 
@@ -2385,6 +2625,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_local-delivery-options@npm:1.0.34":
+  version: 1.0.34
+  resolution: "@wix/auto_sdk_ecom_local-delivery-options@npm:1.0.34"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 054b2e0a77abbdcb48b95e245459ea3fef056fd2a607b26468c633b66172c76afb8504e50094d165f6dda29003cf3fd7a19d2828493ffbbe9c5858cd65ebb5c4
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_manual-tax-mappings@npm:1.0.14":
   version: 1.0.14
   resolution: "@wix/auto_sdk_ecom_manual-tax-mappings@npm:1.0.14"
@@ -2392,6 +2642,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: e27f9ed4a46d20b0fd6cc7fff1e39550f5122a7a70394653505649ccd7f4903f1ef8ea574ced6faa161ef9a884871ce3d1695eaa213ff79cd5b987edb12d9586
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_manual-tax-mappings@npm:1.0.21":
+  version: 1.0.21
+  resolution: "@wix/auto_sdk_ecom_manual-tax-mappings@npm:1.0.21"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 2870add181b2dad85048e71dbb496614d7b8613dbcb8ceaa6b842b926d774c5f840157331a2b40c9bbda70bff6d4f08442b65fc81ed26d1bcad6abdf77d1a72f
   languageName: node
   linkType: hard
 
@@ -2405,6 +2665,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_memberships@npm:1.0.26":
+  version: 1.0.26
+  resolution: "@wix/auto_sdk_ecom_memberships@npm:1.0.26"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: d593a89a9ff10db657271b1008cc7367a004a32ad5eab99dc720d5b298b18677dd995c4323949ee08170b69c51014bfc434d2e112b671dd4b4adb59e1dda6876
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_order-billing@npm:1.0.43":
   version: 1.0.43
   resolution: "@wix/auto_sdk_ecom_order-billing@npm:1.0.43"
@@ -2412,6 +2682,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: abf9c1c8dfc19f2478d92fdd11440ea20568ea68ced2165b080b77086877ec1bb2b9d55dc03a0c5d536e1438febfdc071be8cb9b269df34321e0328ca8639e22
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_order-billing@npm:1.0.51":
+  version: 1.0.51
+  resolution: "@wix/auto_sdk_ecom_order-billing@npm:1.0.51"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 40cf472fa4c514c6b6c66d77db8d7f61eca76905c83198f9d9f5401255bf4e64241a1bdaf6ea31b33a064b15fe559bf0ae8e6b30b4e3de58316fdc0ca2890065
   languageName: node
   linkType: hard
 
@@ -2425,6 +2705,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_order-fulfillments@npm:1.0.40":
+  version: 1.0.40
+  resolution: "@wix/auto_sdk_ecom_order-fulfillments@npm:1.0.40"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: d8d595255ae3fa2811fd9e118fdfeace985bbf36e03fdd379f12bcc3e616f5b16ec4677b22a1752625cb0c49cfcba658986c674a72c9aadd3fc0ffcbbdb82c71
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_order-invoices@npm:1.0.35":
   version: 1.0.35
   resolution: "@wix/auto_sdk_ecom_order-invoices@npm:1.0.35"
@@ -2432,6 +2722,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: dce2f3b1bd51cacd0d7b41b52a01cd33621e83ac2ff8806709969d4be83aafca2fc011201771355c301911940c6aeba028b38484525918f7c5d3837ea6cc7151
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_order-invoices@npm:1.0.41":
+  version: 1.0.41
+  resolution: "@wix/auto_sdk_ecom_order-invoices@npm:1.0.41"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: c032946935a2aa9f6509933ea80a545903888d918d5abf8d617f9a8f68039269012f619e59af24d81f20b27a769da3633cf73a7ed5e0a5092121fa59c3f6ad1b
   languageName: node
   linkType: hard
 
@@ -2445,6 +2745,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_order-payment-requests@npm:1.0.44":
+  version: 1.0.44
+  resolution: "@wix/auto_sdk_ecom_order-payment-requests@npm:1.0.44"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 6d6a7ba5ee9f5e9a557d35d83742956704c64a35b14a19147c1fd0cb1efa46988cb27acd442d951c3aa7127c369bd0ca848d92df9694f5f67ee210581220a40f
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_order-transactions@npm:1.0.51":
   version: 1.0.51
   resolution: "@wix/auto_sdk_ecom_order-transactions@npm:1.0.51"
@@ -2452,6 +2762,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: a70ae85d1f3f92f2a69927dda862a0fe6299e18fb5f175cb87483d9c32a277549d6b7261655bcae26e239975b01069624c951254f89434cc04ab5fe498f166b7
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_order-transactions@npm:1.0.59":
+  version: 1.0.59
+  resolution: "@wix/auto_sdk_ecom_order-transactions@npm:1.0.59"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: b0423e904460476d2a77abe7a043753886e518bcdf26108acb43697c943b94f9cc7bac862d0365476fcf434451119c2f996266ffa969a4ec146ace8a0d7e3f34
   languageName: node
   linkType: hard
 
@@ -2465,6 +2785,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_orders-settings@npm:1.0.34":
+  version: 1.0.34
+  resolution: "@wix/auto_sdk_ecom_orders-settings@npm:1.0.34"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: dcb07af6b0d2ee5d23414e57e1aac73a8e91d16cf00561789ed46ff0e311049e4967d8eb5582fe2847a0f62e760586e7170bc6c4c03324dd36002fa536a96a83
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_orders@npm:1.0.112":
   version: 1.0.112
   resolution: "@wix/auto_sdk_ecom_orders@npm:1.0.112"
@@ -2472,6 +2802,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: bd21066446eb3ef44596bd51232d4eb8a465db96dcde84b4e7f32426d22c521ee3e09c871e2f21c2250993f8bb266a7a212fc5b0f725799b50fdb7f62c577cac
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_orders@npm:1.0.137":
+  version: 1.0.137
+  resolution: "@wix/auto_sdk_ecom_orders@npm:1.0.137"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: d7ebbb00ef3e184c38a59671faa01ba88852bbb849a81bed28b57fc767f51c8b5480ac725be1cefbae0e23e1963714d53bbd5303d09f68f7f0bedb9f9686fa60
   languageName: node
   linkType: hard
 
@@ -2485,6 +2825,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_payment-settings@npm:1.0.78":
+  version: 1.0.78
+  resolution: "@wix/auto_sdk_ecom_payment-settings@npm:1.0.78"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: fdc2028ba1386bcf8b8d7871e21b8bfbccf6df9cc4140e781041eafdc5ad0731314107b094052a540b3f00e2bdc1fe1273e179006b3343703d8049038a12d0f2
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_pickup-locations@npm:1.0.29":
   version: 1.0.29
   resolution: "@wix/auto_sdk_ecom_pickup-locations@npm:1.0.29"
@@ -2492,6 +2842,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: 91d9d2dfd687e41fa2144cbc4669642b25ac79b1d60c6b5ee07f191c2bc8bb2241b07d15a10919a5a35d0a9b3d1bc72911dad10ca3ea5119de35980ab67498d2
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_pickup-locations@npm:1.0.35":
+  version: 1.0.35
+  resolution: "@wix/auto_sdk_ecom_pickup-locations@npm:1.0.35"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: dd265a3d880ca06b5df883e891d7594bd4815051a61ac6ce979e2bac9ad7d33705a0b183f16f4121bf8f21805e88d0599b4c5740092a8108f74e182f006b6946
   languageName: node
   linkType: hard
 
@@ -2505,6 +2865,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_recommendations-provider@npm:1.0.26":
+  version: 1.0.26
+  resolution: "@wix/auto_sdk_ecom_recommendations-provider@npm:1.0.26"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 439f9548fc59100b3e118a8ae864fab46cacaa000b72bf063b0f6b5c25ec104a1cd5d66c15c4157e36929a583b0f79a14179d9cf49f6a08c80215f70634ed3b4
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_recommendations@npm:1.0.31":
   version: 1.0.31
   resolution: "@wix/auto_sdk_ecom_recommendations@npm:1.0.31"
@@ -2512,6 +2882,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: 5ce5842531982fde179f5945e2a646731af9ae1fddb40ca6ea5b9fcf3043010d172628752538c002c3cb3ae55d4def4dac68a4ae6a28572e54361b99ba6ee76c
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_recommendations@npm:1.0.38":
+  version: 1.0.38
+  resolution: "@wix/auto_sdk_ecom_recommendations@npm:1.0.38"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: d4c07a8fa9decdcdb86bd3d796f5c6293fd8bd272621bb3c55a9f9b28fc7e6c9329c02edec0d9c7c7ee68243509d74df66ddff8b29f6455f99e21ce44d694264
   languageName: node
   linkType: hard
 
@@ -2525,6 +2905,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_shipping-options@npm:1.0.44":
+  version: 1.0.44
+  resolution: "@wix/auto_sdk_ecom_shipping-options@npm:1.0.44"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: fd05df8e17e9c4c04cd47e42c2353c3c74f3cb7ea321e038b8e1176c654a8a384e80bcbf6bf92dba02dd4a43bf3a43737d7d223a8bd2029f22ee18122601bafb
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_shipping-rates@npm:1.0.22":
   version: 1.0.22
   resolution: "@wix/auto_sdk_ecom_shipping-rates@npm:1.0.22"
@@ -2532,6 +2922,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: f03c727bfc5ee1cd1bd1412abc95da5382ec449b1330d23c42ab81ed532a63d73e7bfa655037bac95e57418bee1a8a9ebd44b07db3a386f6fbbd35e4430b7fef
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_shipping-rates@npm:1.0.30":
+  version: 1.0.30
+  resolution: "@wix/auto_sdk_ecom_shipping-rates@npm:1.0.30"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: be397544589f79df4171fc528d88fa9f48c4335388e344f00d0a81bf2dfd1e6b316d3b54f97427ee20dd5641586d50f5620197e73d9a7672270360892cb52c8e
   languageName: node
   linkType: hard
 
@@ -2545,6 +2945,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_shippo-configurations@npm:1.0.45":
+  version: 1.0.45
+  resolution: "@wix/auto_sdk_ecom_shippo-configurations@npm:1.0.45"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 872135f4a1d90f507245ce08e87c4b39a41ba273f7d3a818ea98b6e2b2b3141ed275aae577f26b272ccdb971df06b89ae7bab24c0f5d862e62b6731ed1dd138f
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_subscription-contracts@npm:1.0.62":
   version: 1.0.62
   resolution: "@wix/auto_sdk_ecom_subscription-contracts@npm:1.0.62"
@@ -2552,6 +2962,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: 3c57815dacfe3233514c62c6d674860cec8511a9a393a3ec85fcbcc15e53969688ccbae4abb56aa09e689def4fd9f98d135a6f4b0bc238c4cb190ba3ef4c8f4b
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_subscription-contracts@npm:1.0.73":
+  version: 1.0.73
+  resolution: "@wix/auto_sdk_ecom_subscription-contracts@npm:1.0.73"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 2cdb67b3399f7b5a07ab661735dfbd1611206043fe7054f9c3420240547622b3765b205c41068bab1a97566d6abec85b56a0a0d1e6c4fcffc9659411b75e6a0d
   languageName: node
   linkType: hard
 
@@ -2565,6 +2985,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_tax-calculation-provider@npm:1.0.23":
+  version: 1.0.23
+  resolution: "@wix/auto_sdk_ecom_tax-calculation-provider@npm:1.0.23"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: bf70083a7eb26eecd101c5f59b99c8ecf9aaed2e0aa163fbf6a55fb773679bcbb752de003e5904fedfd5dbea9cea91731b611f169fa36e01607078d8784942fe
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_tax-calculation@npm:1.0.34":
   version: 1.0.34
   resolution: "@wix/auto_sdk_ecom_tax-calculation@npm:1.0.34"
@@ -2572,6 +3002,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: 8f3c935ac6d48a3da460c6676bc4e22052044277ff0cc1689a7657922987c54862b4e745e0196db95120d6022e72e594aec484b13d79dfd6de25f2ffcd896656
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_tax-calculation@npm:1.0.42":
+  version: 1.0.42
+  resolution: "@wix/auto_sdk_ecom_tax-calculation@npm:1.0.42"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 506f8a94ade48210622f1d04bf6c132e443e58c972c2d2379b6bc4adfb7c3adaf9b104cb8915edc77a0ed37360bf5426b828d12726512e6e0fb318aaf6577920
   languageName: node
   linkType: hard
 
@@ -2585,6 +3025,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_tax-groups@npm:1.0.41":
+  version: 1.0.41
+  resolution: "@wix/auto_sdk_ecom_tax-groups@npm:1.0.41"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: c573bc9503980ecb9393df4e4f26ca9773fd184e48a478e5ce8773d9648f5e448c756215fd1693f46b483ba01b99729101d98ddd604c0a6712fdcbf090251fab
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_tax-regions@npm:1.0.33":
   version: 1.0.33
   resolution: "@wix/auto_sdk_ecom_tax-regions@npm:1.0.33"
@@ -2592,6 +3042,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: 881e50997bc4dc411157dae4f2af4b47ec485c54a12a0902e8755ed2ae9f5df7bd45de8f385e0d5119031996381542a1579218647d25d90c7648e359f0d0957e
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_tax-regions@npm:1.0.39":
+  version: 1.0.39
+  resolution: "@wix/auto_sdk_ecom_tax-regions@npm:1.0.39"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 277d6abc0162062d3fe59af753d5b871874eb66030373885242f55b2b93145aa1b0cc3b8ab7abdc972e9a88b11b814b34c657d2572c9c6f6650e73323530f8fd
   languageName: node
   linkType: hard
 
@@ -2605,6 +3065,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_tip-settings@npm:1.0.40":
+  version: 1.0.40
+  resolution: "@wix/auto_sdk_ecom_tip-settings@npm:1.0.40"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: a244e0f8f36a8e6a3fa752c8caf054ca27595c95d9421abb5d6616174227b0c4ac320dfc4a91ee148243f335b581f636861802461f1b8ce9fbe4c35865c81eaa
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_tippable-staff@npm:1.0.26":
   version: 1.0.26
   resolution: "@wix/auto_sdk_ecom_tippable-staff@npm:1.0.26"
@@ -2612,6 +3082,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: c4656246ea1e14caccb3f7354a99b4072f9fef2129dfc2deba64b8c474fbcfdccecb77c582841ed63fd6b68686e6f484b9981a97ed3ae2965848deacfe0ffdef
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_tippable-staff@npm:1.0.34":
+  version: 1.0.34
+  resolution: "@wix/auto_sdk_ecom_tippable-staff@npm:1.0.34"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 21f6494d3cd13c1d25e234ba86bbf7dcc062b3850ca4dff461732fb1abac746b68e086c360d0af1b49a28fc3c1e5b787ab94460a41b6155fe6cbc9a414a138de
   languageName: node
   linkType: hard
 
@@ -2625,6 +3105,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_tips@npm:1.0.46":
+  version: 1.0.46
+  resolution: "@wix/auto_sdk_ecom_tips@npm:1.0.46"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 780642598fe8e9a92df9e554527d29ef64a72424789e7659763fa3376f3eab0768ef2c6583a755ce4540e87787b8d95e5f621b01047f7ba6e2d7106a5fa2c333
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_totals-calculator@npm:1.0.58":
   version: 1.0.58
   resolution: "@wix/auto_sdk_ecom_totals-calculator@npm:1.0.58"
@@ -2635,6 +3125,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_ecom_totals-calculator@npm:1.0.69":
+  version: 1.0.69
+  resolution: "@wix/auto_sdk_ecom_totals-calculator@npm:1.0.69"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 78d870a96784541a2b089373e5043884c7cdd0635cbed6e4333f2f255ca2425f910e5c406f64bca8f3076206fea95e7e725d61c38c80862851e5568e07ccbb21
+  languageName: node
+  linkType: hard
+
 "@wix/auto_sdk_ecom_validations@npm:1.0.29":
   version: 1.0.29
   resolution: "@wix/auto_sdk_ecom_validations@npm:1.0.29"
@@ -2642,6 +3142,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: 454faaa057bb5ae59fc55230fa2a4e9dbeab99e81dc4e6947b1a3dbc243c11b794d824c3122417cea1394eea102a4a03e39fea1c2d200bf05c2ca4389a620fb4
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_ecom_validations@npm:1.0.41":
+  version: 1.0.41
+  resolution: "@wix/auto_sdk_ecom_validations@npm:1.0.41"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 655858b407cea2ef66bbc8658844f25901ce3406ff0af425a30db322cf239dd4a3bbdb346531f1504becbff5e14dd211f3eeae0d0ae3100614d383958a5da33f
   languageName: node
   linkType: hard
 
@@ -3075,57 +3585,67 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_abandoned-carts@npm:1.0.25":
-  version: 1.0.25
-  resolution: "@wix/auto_sdk_stores_abandoned-carts@npm:1.0.25"
+"@wix/auto_sdk_stores_abandoned-carts@npm:1.0.31":
+  version: 1.0.31
+  resolution: "@wix/auto_sdk_stores_abandoned-carts@npm:1.0.31"
   dependencies:
-    "@wix/sdk-runtime": ^0.5.0
-    "@wix/sdk-types": ^1.13.35
-  checksum: b43d5b3f179e89015eec300d9abbcf603aa2550d1a291816a9e8e12fe0b62de7748f0530d832358fe0c04fd49c3a986d740a932d8d4e49791e04f752d1db07bd
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 75476a77b3728cebe38d12a746674159cc4faa2b776a9bba4ceccb8ef07bd155de0295a6eb7b80f5d6c7a80ea4f7355c96743f33b8d8555152eacb7750c8e6a8
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_brands-v-3@npm:1.0.35":
-  version: 1.0.35
-  resolution: "@wix/auto_sdk_stores_brands-v-3@npm:1.0.35"
+"@wix/auto_sdk_stores_brands-v-3@npm:1.0.43":
+  version: 1.0.43
+  resolution: "@wix/auto_sdk_stores_brands-v-3@npm:1.0.43"
   dependencies:
-    "@wix/sdk-runtime": ^0.5.0
-    "@wix/sdk-types": ^1.13.35
-  checksum: 255aa7db5335ae14dd69b5069ce77fccf71103c8b43d2f4dbbbf466b13fb850a3e2d85c04fe576dcb76871b74aede038e556bd4f198039a69d4af9731348a677
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 134fc54170ae43bb5c0669b9278436827f3f6901f19e4efb37ca9fb34ed8ddb5b1f975347b2c2121a0246c708e645b02f2a6151f5728924ce005a97168ed3ce8
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_catalog-imports-v-3@npm:1.0.6":
-  version: 1.0.6
-  resolution: "@wix/auto_sdk_stores_catalog-imports-v-3@npm:1.0.6"
+"@wix/auto_sdk_stores_catalog-imports-v-3@npm:1.0.15":
+  version: 1.0.15
+  resolution: "@wix/auto_sdk_stores_catalog-imports-v-3@npm:1.0.15"
   dependencies:
-    "@wix/sdk-runtime": ^0.5.0
-    "@wix/sdk-types": ^1.13.35
-  checksum: 032856a31b035c12d1720a2d20e4ec71b898783a7ed429983270ddd9b6c32cd63b32f7e9923dac94808dab369565f8d5a5dbbe5ce77f38ce42b5cdc27e205744
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: e2bd8530586ce7e29f106d5c49e255945730610759063c37e7a43e9a236240a71741ec0b3a21cd973b7c41c43fb99dd834003ca285f5b8aa8f35407f6af95d58
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_catalog-versioning@npm:1.0.36":
-  version: 1.0.36
-  resolution: "@wix/auto_sdk_stores_catalog-versioning@npm:1.0.36"
+"@wix/auto_sdk_stores_catalog-versioning@npm:1.0.50":
+  version: 1.0.50
+  resolution: "@wix/auto_sdk_stores_catalog-versioning@npm:1.0.50"
   dependencies:
-    "@wix/sdk-runtime": ^0.5.0
-    "@wix/sdk-types": ^1.13.35
-  checksum: 248a0db2332beb3a05d94ece163d26ce9256dce1a34e8c8cc30ecdc585b8d94409764879ebfd27cc41fa0aa1b9218dc1e50c117a8f99e4ebadaa1a323c210423
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 4fd4e6ff5ad1e9ce3f35d2715f0903f5ec1fb9d0b4257d47f11971396c3f75aa3fa8ddb2beabb89cb01142a71e1845203cbb34056df0737917547c3daaa0f083
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_collections@npm:1.0.22":
-  version: 1.0.22
-  resolution: "@wix/auto_sdk_stores_collections@npm:1.0.22"
+"@wix/auto_sdk_stores_collections@npm:1.0.28":
+  version: 1.0.28
+  resolution: "@wix/auto_sdk_stores_collections@npm:1.0.28"
   dependencies:
-    "@wix/sdk-runtime": ^0.5.0
-    "@wix/sdk-types": ^1.13.35
-  checksum: ba3739235bf87c0ed67803163dc8aa46f46f1cc386c1e7accc0d86c5aa04c63c95e0d5bc1e151074634b5e8fa47f2f64bb5d532e5b65e6f7bae9d48f6cc6b96b
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 078396b1e05b0cb6c865e2a1937d61ab9a76b1f90ac64141fd9761cd9d2b695a9c77a181f6451edd206867b0f19bfe54fe50883160b5c5218e64ee2b4ef9b87b
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_customizations-v-3@npm:1.0.37, @wix/auto_sdk_stores_customizations-v-3@npm:^1.0.26":
+"@wix/auto_sdk_stores_customizations-v-3@npm:1.0.44":
+  version: 1.0.44
+  resolution: "@wix/auto_sdk_stores_customizations-v-3@npm:1.0.44"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: d1646dfff71f92c8aa89ed81d8284eea6ee1be1e4bc29de80a028fb7b91d0d52bf3b6a556dcb1c33ad7017bb848e303a2d7b7effb510d3989b0e40da5058ca56
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_stores_customizations-v-3@npm:^1.0.26":
   version: 1.0.37
   resolution: "@wix/auto_sdk_stores_customizations-v-3@npm:1.0.37"
   dependencies:
@@ -3135,17 +3655,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_info-sections-v-3@npm:1.0.39":
-  version: 1.0.39
-  resolution: "@wix/auto_sdk_stores_info-sections-v-3@npm:1.0.39"
+"@wix/auto_sdk_stores_info-sections-v-3@npm:1.0.50":
+  version: 1.0.50
+  resolution: "@wix/auto_sdk_stores_info-sections-v-3@npm:1.0.50"
   dependencies:
-    "@wix/sdk-runtime": ^0.5.0
-    "@wix/sdk-types": ^1.13.35
-  checksum: 8a45b51bc847f8ae0cb8c315c2f2ebc78644ef100ac86b60f76e09c7003c7c0c88f5f708937058d4d816915ec8ac5b2ea3ceb5c305012cc2a4a4c37ea6a0e1ad
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 775703dbf5d46c9dcf2dbd69edb5d23727ae20def3e59593d7bd13091e8abc3e255588ba1cb788b687fe0b7e94c4d691bbfebf667eb413d2984812aaf2f42fee
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_inventory-items-v-3@npm:1.0.39, @wix/auto_sdk_stores_inventory-items-v-3@npm:^1.0.26":
+"@wix/auto_sdk_stores_inventory-items-v-3@npm:1.0.46":
+  version: 1.0.46
+  resolution: "@wix/auto_sdk_stores_inventory-items-v-3@npm:1.0.46"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 1fb2158855e41636b5f9d73b82547aa24f55fe5463139452114615fa1ceb5ebb0594fdb016294f8503cfc09360974cc1d3901ad3be5487a5888db28127d82020
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_stores_inventory-items-v-3@npm:^1.0.26":
   version: 1.0.39
   resolution: "@wix/auto_sdk_stores_inventory-items-v-3@npm:1.0.39"
   dependencies:
@@ -3155,17 +3685,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_inventory@npm:1.0.26":
-  version: 1.0.26
-  resolution: "@wix/auto_sdk_stores_inventory@npm:1.0.26"
+"@wix/auto_sdk_stores_inventory@npm:1.0.32":
+  version: 1.0.32
+  resolution: "@wix/auto_sdk_stores_inventory@npm:1.0.32"
   dependencies:
-    "@wix/sdk-runtime": ^0.5.0
-    "@wix/sdk-types": ^1.13.35
-  checksum: c5de811a024cafdfe882633a9a5c96a39e592c6a2abd8369fba92082879372f1302ecd4d3523bb8da24d6b864208fc626a6355eb6edfda577af5228c9322eba4
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 1c96339e265d99f4ee2a143e46b3db92faa4639300da5be61fb15963ae71bb2cbc278c8f646bfa3dd55d394032e2766d7351c7a62b78cac5a6983b83d436e9ba
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_products-v-3@npm:1.0.68, @wix/auto_sdk_stores_products-v-3@npm:^1.0.53":
+"@wix/auto_sdk_stores_products-v-3@npm:1.0.83":
+  version: 1.0.83
+  resolution: "@wix/auto_sdk_stores_products-v-3@npm:1.0.83"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 1d80866eefb7f154614a5e6d99fd11fafc078241afc2545a45b21dbc13ed61d8d562210ea23c787ab469fedb841db54d353a3c8bd17b6f55282facecb781b32c
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_stores_products-v-3@npm:^1.0.53":
   version: 1.0.68
   resolution: "@wix/auto_sdk_stores_products-v-3@npm:1.0.68"
   dependencies:
@@ -3175,17 +3715,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_products@npm:1.0.37":
-  version: 1.0.37
-  resolution: "@wix/auto_sdk_stores_products@npm:1.0.37"
+"@wix/auto_sdk_stores_products@npm:1.0.44":
+  version: 1.0.44
+  resolution: "@wix/auto_sdk_stores_products@npm:1.0.44"
   dependencies:
-    "@wix/sdk-runtime": ^0.5.0
-    "@wix/sdk-types": ^1.13.35
-  checksum: e01faa95f8dcd3e2aa8153d3081bdb42986f8f10018dcdf1e092601498def340d4f20d8b2f593c431f2df2ec581e0c7141fd3e212ac416d49a9bfa7701643185
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: ecf7982fa08df7f82819f577dd5201b4b7fec34795a885af44f110e623181a2576edbf3b8b157d20681aba7ab3d0e790329585e04bc7f887476b38a63339ab4b
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_read-only-variants-v-3@npm:1.0.31, @wix/auto_sdk_stores_read-only-variants-v-3@npm:^1.0.23":
+"@wix/auto_sdk_stores_read-only-variants-v-3@npm:1.0.43":
+  version: 1.0.43
+  resolution: "@wix/auto_sdk_stores_read-only-variants-v-3@npm:1.0.43"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: a617f3b93e6579e6d63c115afd2e7ce1a80eeb7ad2456ef0fc934c5567579c3ad5c3c52ab8ba220255c4986b234b0bc479bcedbd210775c979281bc167e1e8d8
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_stores_read-only-variants-v-3@npm:^1.0.23":
   version: 1.0.31
   resolution: "@wix/auto_sdk_stores_read-only-variants-v-3@npm:1.0.31"
   dependencies:
@@ -3195,43 +3745,43 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_ribbons-v-3@npm:1.0.24":
-  version: 1.0.24
-  resolution: "@wix/auto_sdk_stores_ribbons-v-3@npm:1.0.24"
+"@wix/auto_sdk_stores_ribbons-v-3@npm:1.0.32":
+  version: 1.0.32
+  resolution: "@wix/auto_sdk_stores_ribbons-v-3@npm:1.0.32"
   dependencies:
-    "@wix/sdk-runtime": ^0.5.0
-    "@wix/sdk-types": ^1.13.35
-  checksum: ea06923d538e742082444b8ef9c0056aa3a80bfc82c35a2689234664002f4d57fdeb55c26f081de227d082a5414bc9d556b012c20b71e80e950848da3bcdd5a3
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: d36aef09ef2361b86e19dffbbc21191d7aa15c637e31bef96fe24558b1e88e2a94c297d1220ff95edaa0564c52fce30507dfb5a21822c7ad78a2e64013e4cb28
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_stores-locations-v-3@npm:1.0.25":
-  version: 1.0.25
-  resolution: "@wix/auto_sdk_stores_stores-locations-v-3@npm:1.0.25"
+"@wix/auto_sdk_stores_stores-locations-v-3@npm:1.0.31":
+  version: 1.0.31
+  resolution: "@wix/auto_sdk_stores_stores-locations-v-3@npm:1.0.31"
   dependencies:
-    "@wix/sdk-runtime": ^0.5.0
-    "@wix/sdk-types": ^1.13.35
-  checksum: b231fc393f7859d9356b274375ca9f76722ffdad124ad48ab52859b7dc806794800a3fb59085286c1909b483eafce9090333d6f70d659547eb35383f2a7c3df3
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 56c5810e337880e21753a3f6d3af1afe759f4b5d16faf6c338709103f36eac5d2992efda72c327bba2615df12ab0df8daac369cea0e77091f854e6ca60db908e
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_subscription-options@npm:1.0.23":
-  version: 1.0.23
-  resolution: "@wix/auto_sdk_stores_subscription-options@npm:1.0.23"
+"@wix/auto_sdk_stores_subscription-options@npm:1.0.29":
+  version: 1.0.29
+  resolution: "@wix/auto_sdk_stores_subscription-options@npm:1.0.29"
   dependencies:
-    "@wix/sdk-runtime": ^0.5.0
-    "@wix/sdk-types": ^1.13.35
-  checksum: 3d9eeaa9d8c589900a5b10206c529680edf00ba126175c5da09ea0fa5cccf7f049a17ac464c283d47032bd6a749b3b28e8814ad10007ef2cb974b722d90b167d
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 34be234278a5310a084229fe5851db84bd867c7e3be9121670eadffb79d598da079d00a44213ec4e0331eb029b3c7884d23e9ddd176ac411494d8081eabd02c7
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_stores_wishlist@npm:1.0.20":
-  version: 1.0.20
-  resolution: "@wix/auto_sdk_stores_wishlist@npm:1.0.20"
+"@wix/auto_sdk_stores_wishlist@npm:1.0.26":
+  version: 1.0.26
+  resolution: "@wix/auto_sdk_stores_wishlist@npm:1.0.26"
   dependencies:
-    "@wix/sdk-runtime": ^0.5.0
-    "@wix/sdk-types": ^1.13.35
-  checksum: 9515eba16eb50fe7aeac8a0eff10b479b55bc7f6ddf8aa78af5a69a02c9c63162a06d277ac35481302df3a944bdc85e0f522ce9c1f99157a87d1867ec73d64b8
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 027e2f335adfa6ddfdf4c82d129e962a17e1d5139f046317363c92b4bcc40e7163089c210c77ce5c3320ae459d2d55a3e0a016fbe223088fd43c919536b29505
   languageName: node
   linkType: hard
 
@@ -3329,7 +3879,68 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@wix/ecom@npm:^1.0.1278, @wix/ecom@npm:^1.0.474":
+"@wix/ecom@npm:^1.0.1461":
+  version: 1.0.1501
+  resolution: "@wix/ecom@npm:1.0.1501"
+  dependencies:
+    "@wix/auto_sdk_ecom_abandoned-checkouts": 1.0.53
+    "@wix/auto_sdk_ecom_additional-fees": 1.0.36
+    "@wix/auto_sdk_ecom_back-in-stock-notifications": 1.0.44
+    "@wix/auto_sdk_ecom_back-in-stock-settings": 1.0.35
+    "@wix/auto_sdk_ecom_cart": 1.0.103
+    "@wix/auto_sdk_ecom_cart-v-2": 1.0.50
+    "@wix/auto_sdk_ecom_catalog": 1.0.44
+    "@wix/auto_sdk_ecom_checkout": 1.0.96
+    "@wix/auto_sdk_ecom_checkout-content": 1.0.30
+    "@wix/auto_sdk_ecom_checkout-settings": 1.0.43
+    "@wix/auto_sdk_ecom_checkout-templates": 1.0.82
+    "@wix/auto_sdk_ecom_currencies": 1.0.29
+    "@wix/auto_sdk_ecom_current-cart": 1.0.104
+    "@wix/auto_sdk_ecom_current-cart-v-2": 1.0.50
+    "@wix/auto_sdk_ecom_custom-triggers": 1.0.29
+    "@wix/auto_sdk_ecom_delivery-profile": 1.0.85
+    "@wix/auto_sdk_ecom_delivery-solutions": 1.0.45
+    "@wix/auto_sdk_ecom_discount-rules": 1.0.59
+    "@wix/auto_sdk_ecom_discounts": 1.0.26
+    "@wix/auto_sdk_ecom_discounts-custom-trigger": 1.0.35
+    "@wix/auto_sdk_ecom_draft-orders": 1.0.91
+    "@wix/auto_sdk_ecom_gift-vouchers": 1.0.36
+    "@wix/auto_sdk_ecom_gift-vouchers-provider": 1.0.27
+    "@wix/auto_sdk_ecom_inventory": 1.0.16
+    "@wix/auto_sdk_ecom_local-delivery-options": 1.0.34
+    "@wix/auto_sdk_ecom_manual-tax-mappings": 1.0.21
+    "@wix/auto_sdk_ecom_memberships": 1.0.26
+    "@wix/auto_sdk_ecom_order-billing": 1.0.51
+    "@wix/auto_sdk_ecom_order-fulfillments": 1.0.40
+    "@wix/auto_sdk_ecom_order-invoices": 1.0.41
+    "@wix/auto_sdk_ecom_order-payment-requests": 1.0.44
+    "@wix/auto_sdk_ecom_order-transactions": 1.0.59
+    "@wix/auto_sdk_ecom_orders": 1.0.137
+    "@wix/auto_sdk_ecom_orders-settings": 1.0.34
+    "@wix/auto_sdk_ecom_payment-settings": 1.0.78
+    "@wix/auto_sdk_ecom_pickup-locations": 1.0.35
+    "@wix/auto_sdk_ecom_recommendations": 1.0.38
+    "@wix/auto_sdk_ecom_recommendations-provider": 1.0.26
+    "@wix/auto_sdk_ecom_shipping-options": 1.0.44
+    "@wix/auto_sdk_ecom_shipping-rates": 1.0.30
+    "@wix/auto_sdk_ecom_shippo-configurations": 1.0.45
+    "@wix/auto_sdk_ecom_subscription-contracts": 1.0.73
+    "@wix/auto_sdk_ecom_tax-calculation": 1.0.42
+    "@wix/auto_sdk_ecom_tax-calculation-provider": 1.0.23
+    "@wix/auto_sdk_ecom_tax-groups": 1.0.41
+    "@wix/auto_sdk_ecom_tax-regions": 1.0.39
+    "@wix/auto_sdk_ecom_tip-settings": 1.0.40
+    "@wix/auto_sdk_ecom_tippable-staff": 1.0.34
+    "@wix/auto_sdk_ecom_tips": 1.0.46
+    "@wix/auto_sdk_ecom_totals-calculator": 1.0.69
+    "@wix/auto_sdk_ecom_validations": 1.0.41
+    "@wix/ecom_app-extensions": 1.0.95
+    "@wix/headless-ecom": 0.0.35
+  checksum: 115e7d7d131a90cf07a6b823e8f1254c5220a75286547c4fc4d26cda2b8d6db33f4ea0c2b9ef845fd2338b4e29cc2872c18592a553d2fe8f23e4f6fffc1e3d29
+  languageName: node
+  linkType: hard
+
+"@wix/ecom@npm:^1.0.474":
   version: 1.0.1417
   resolution: "@wix/ecom@npm:1.0.1417"
   dependencies:
@@ -3397,6 +4008,16 @@ __metadata:
     "@wix/sdk-runtime": ^0.5.0
     "@wix/sdk-types": ^1.13.35
   checksum: 82ba2fc2cf3d6848000909bb680539c9ad09b81d03cd5b97483aa0e4e56ec74594e6276adda31ad6c3cb9a58d60b4bd714b738d2c9e1bb6a8462020240f48b40
+  languageName: node
+  linkType: hard
+
+"@wix/ecom_app-extensions@npm:1.0.95":
+  version: 1.0.95
+  resolution: "@wix/ecom_app-extensions@npm:1.0.95"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.13.35
+  checksum: 3dad0f159b4e4e426ff334d1830e44ca08aa3d4ed0bf6f89c48b86d311b1243e6de96c4e7cb81c98bf1b49298ce292cb12fa1c8691adfba746dee4f7335d25a0
   languageName: node
   linkType: hard
 
@@ -3547,21 +4168,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@wix/headless-ecom@npm:0.0.32":
-  version: 0.0.32
-  resolution: "@wix/headless-ecom@npm:0.0.32"
+"@wix/headless-ecom@npm:0.0.35":
+  version: 0.0.35
+  resolution: "@wix/headless-ecom@npm:0.0.35"
   dependencies:
     "@radix-ui/react-slot": ^1.1.0
     "@wix/auto_sdk_ecom_checkout": ^1.0.61
     "@wix/auto_sdk_ecom_current-cart": ^1.0.56
-    "@wix/headless-media": 0.0.15
+    "@wix/headless-media": 0.0.17
     "@wix/redirects": ^1.0.0
     "@wix/sdk": ^1.15.24
     "@wix/services-definitions": ^0.1.4
     "@wix/services-manager-react": ^0.1.26
   peerDependencies:
-    "@wix/headless-components": 0.0.16
-  checksum: 2a6bfe7749d4e78b01a6d05c1103d80d1a8933e230fc88f526d47b1910948ef792b9fe2925b9f3b60a17474ea1f5be01506f4e266039b00cb04bdf235570a0f9
+    "@wix/headless-components": ^0.0.0
+  checksum: 5ba0cbf28081f895ea9c2acae6cf7fb1ab295c6995281355ab544450a0808fe58752efc5d5d604c2293e599b74a6633e8fd9fc6cb139198577155e9cce0a8fd9
   languageName: node
   linkType: hard
 
@@ -3617,9 +4238,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@wix/headless-stores@npm:^0.0.96":
-  version: 0.0.96
-  resolution: "@wix/headless-stores@npm:0.0.96"
+"@wix/headless-media@npm:0.0.17":
+  version: 0.0.17
+  resolution: "@wix/headless-media@npm:0.0.17"
+  dependencies:
+    "@wix/sdk": ^1.17.1
+    "@wix/services-definitions": ^0.1.4
+    "@wix/services-manager-react": ^0.1.26
+  checksum: 72067c79e0383a4192c7491e9ff37515f612f6f7462b0094129897e23bfbb2e6ef5afd7f39f64eb8d04eb1c27ab1e95f9fc4817a2b98d25b898eed88b26d6e38
+  languageName: node
+  linkType: hard
+
+"@wix/headless-stores@npm:^0.0.101":
+  version: 0.0.101
+  resolution: "@wix/headless-stores@npm:0.0.101"
   dependencies:
     "@radix-ui/react-slot": ^1.2.3
     "@wix/auto_sdk_bookings_availability-calendar": ^1.0.155
@@ -3628,17 +4260,17 @@ __metadata:
     "@wix/auto_sdk_stores_inventory-items-v-3": ^1.0.26
     "@wix/auto_sdk_stores_products-v-3": ^1.0.53
     "@wix/auto_sdk_stores_read-only-variants-v-3": ^1.0.23
-    "@wix/ecom": ^1.0.1278
+    "@wix/ecom": ^1.0.1461
     "@wix/essentials": ^0.1.24
-    "@wix/headless-ecom": 0.0.32
-    "@wix/headless-media": 0.0.15
-    "@wix/headless-utils": 0.0.4
+    "@wix/headless-ecom": 0.0.35
+    "@wix/headless-media": 0.0.17
+    "@wix/headless-utils": 0.0.7
     "@wix/redirects": ^1.0.83
     "@wix/services-definitions": ^0.1.4
     "@wix/services-manager-react": ^0.1.26
   peerDependencies:
-    "@wix/headless-components": 0.0.16
-  checksum: ef5b92d2be38cd18c67d13a7fa55288643c3510b7f55f9037aedf0e51e9a4174d204726b02d5428a2052846da84e29a4658a282183e1c5364e0c42e5ce21a085
+    "@wix/headless-components": ^0.0.0
+  checksum: 49c4a67a65b5ff6c5837b998e2968b2b8a81761ccceb0b93ecf31a4b1019de3dbc13bc8225363a07525819f487da844f74b869c9931d32e6e0e84799409a49a4
   languageName: node
   linkType: hard
 
@@ -3650,6 +4282,17 @@ __metadata:
   peerDependencies:
     react: ">=16.3.0"
   checksum: cb229012c5ad6af6f365d2bd6f682ff9fa441ef16146edc791494f5dc91b910d69fa9be6f0bec45b3723402e26365ee34a5a4c70038c55db3f27500a09c602f9
+  languageName: node
+  linkType: hard
+
+"@wix/headless-utils@npm:0.0.7":
+  version: 0.0.7
+  resolution: "@wix/headless-utils@npm:0.0.7"
+  dependencies:
+    "@radix-ui/react-slot": ^1.2.3
+  peerDependencies:
+    react: ">=16.3.0"
+  checksum: 5ea328240127eca7762529e6dc6b907e972e111aae7c4688b688886bdbb3a0645bdf839eff2462f17f08543f9f8e0654586b48645bde813c19c4cb7cfb59e1f0
   languageName: node
   linkType: hard
 
@@ -3862,6 +4505,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/sdk-runtime@npm:^1.0.0":
+  version: 1.0.0
+  resolution: "@wix/sdk-runtime@npm:1.0.0"
+  dependencies:
+    "@wix/sdk-context": 0.0.1
+    "@wix/sdk-types": 1.14.0
+  checksum: ad4957b75bca1f316cc8542768c3f3b77a7363a3359dca567f01c665a2a4979881dac1b98c38e54e2f96c8064dd2ed0701ebbc8434cfb3392d1109e0052ea849
+  languageName: node
+  linkType: hard
+
 "@wix/sdk-types@npm:1.14.0, @wix/sdk-types@npm:^1.13.35, @wix/sdk-types@npm:^1.13.41":
   version: 1.14.0
   resolution: "@wix/sdk-types@npm:1.14.0"
@@ -3870,6 +4523,17 @@ __metadata:
     "@wix/monitoring-types": ^0.12.0
     type-fest: ^4.41.0
   checksum: 01500f0616d6437582c4655cf9e471e7fc22d385d1b05ef4316407559d27ad7392af1a897fd27d78e72701ebc037282888d72c2898b4e1b76f477854f7480377
+  languageName: node
+  linkType: hard
+
+"@wix/sdk-types@npm:^1.15.0":
+  version: 1.16.0
+  resolution: "@wix/sdk-types@npm:1.16.0"
+  dependencies:
+    "@wix/error-handler-types": ^1.19.0
+    "@wix/monitoring-types": ^0.12.0
+    type-fest: ^4.41.0
+  checksum: 01d514a79862b102bac5fc52e27c37c90bfa8a66af33f7f4f12a5366cb6b2ca364d63fc599063344e5175c8cbcc915a773718a192ab9d063460abfe60a99e549
   languageName: node
   linkType: hard
 
@@ -3929,38 +4593,38 @@ __metadata:
   linkType: hard
 
 "@wix/stores@npm:^1.0.71":
-  version: 1.0.533
-  resolution: "@wix/stores@npm:1.0.533"
+  version: 1.0.569
+  resolution: "@wix/stores@npm:1.0.569"
   dependencies:
-    "@wix/auto_sdk_stores_abandoned-carts": 1.0.25
-    "@wix/auto_sdk_stores_brands-v-3": 1.0.35
-    "@wix/auto_sdk_stores_catalog-imports-v-3": 1.0.6
-    "@wix/auto_sdk_stores_catalog-versioning": 1.0.36
-    "@wix/auto_sdk_stores_collections": 1.0.22
-    "@wix/auto_sdk_stores_customizations-v-3": 1.0.37
-    "@wix/auto_sdk_stores_info-sections-v-3": 1.0.39
-    "@wix/auto_sdk_stores_inventory": 1.0.26
-    "@wix/auto_sdk_stores_inventory-items-v-3": 1.0.39
-    "@wix/auto_sdk_stores_products": 1.0.37
-    "@wix/auto_sdk_stores_products-v-3": 1.0.68
-    "@wix/auto_sdk_stores_read-only-variants-v-3": 1.0.31
-    "@wix/auto_sdk_stores_ribbons-v-3": 1.0.24
-    "@wix/auto_sdk_stores_stores-locations-v-3": 1.0.25
-    "@wix/auto_sdk_stores_subscription-options": 1.0.23
-    "@wix/auto_sdk_stores_wishlist": 1.0.20
-    "@wix/headless-stores": ^0.0.96
-    "@wix/stores_app-extensions": 1.0.40
-  checksum: ab8e05112f209091266acba4f50f6ecc8e9d6b6c9e1e918700621aa791d8fa749683c37528d54d75e04889700432686014b3bf57cbe2c2c82db0abf1fcb1c273
+    "@wix/auto_sdk_stores_abandoned-carts": 1.0.31
+    "@wix/auto_sdk_stores_brands-v-3": 1.0.43
+    "@wix/auto_sdk_stores_catalog-imports-v-3": 1.0.15
+    "@wix/auto_sdk_stores_catalog-versioning": 1.0.50
+    "@wix/auto_sdk_stores_collections": 1.0.28
+    "@wix/auto_sdk_stores_customizations-v-3": 1.0.44
+    "@wix/auto_sdk_stores_info-sections-v-3": 1.0.50
+    "@wix/auto_sdk_stores_inventory": 1.0.32
+    "@wix/auto_sdk_stores_inventory-items-v-3": 1.0.46
+    "@wix/auto_sdk_stores_products": 1.0.44
+    "@wix/auto_sdk_stores_products-v-3": 1.0.83
+    "@wix/auto_sdk_stores_read-only-variants-v-3": 1.0.43
+    "@wix/auto_sdk_stores_ribbons-v-3": 1.0.32
+    "@wix/auto_sdk_stores_stores-locations-v-3": 1.0.31
+    "@wix/auto_sdk_stores_subscription-options": 1.0.29
+    "@wix/auto_sdk_stores_wishlist": 1.0.26
+    "@wix/headless-stores": ^0.0.101
+    "@wix/stores_app-extensions": 1.0.46
+  checksum: d1a5b01802892fdcb1863e1ca8adcd2af11f59615d575167425a7999b46ed5233513a8478a0238f0a147bfd7fb61295b60a968c52360a778001e90a00f2e3dde
   languageName: node
   linkType: hard
 
-"@wix/stores_app-extensions@npm:1.0.40":
-  version: 1.0.40
-  resolution: "@wix/stores_app-extensions@npm:1.0.40"
+"@wix/stores_app-extensions@npm:1.0.46":
+  version: 1.0.46
+  resolution: "@wix/stores_app-extensions@npm:1.0.46"
   dependencies:
-    "@wix/sdk-runtime": ^0.5.0
-    "@wix/sdk-types": ^1.13.35
-  checksum: 2dc17a0d2003990e8efadebb96b48bb4f0083f18a062398aa688d2a9e5fad71c9ae13da45ed4203645c5fcffbeefd8be496fd4f82009850f12edc70bb7634ddc
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: 64e98ff32dbe6a325c49535cd150e36f25890cf408026e1c8670972c5a5c516acbccc99e993471b66a9665c31361f595b934d422bb175f09a4c12650a6b69934
   languageName: node
   linkType: hard
 
