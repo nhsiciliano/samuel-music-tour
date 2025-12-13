@@ -3065,13 +3065,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@wix/auto_sdk_redirects_redirects@npm:1.0.25":
-  version: 1.0.25
-  resolution: "@wix/auto_sdk_redirects_redirects@npm:1.0.25"
+"@wix/auto_sdk_redirects_redirects@npm:1.0.34":
+  version: 1.0.34
+  resolution: "@wix/auto_sdk_redirects_redirects@npm:1.0.34"
   dependencies:
-    "@wix/sdk-runtime": ^0.3.55
-    "@wix/sdk-types": ^1.13.35
-  checksum: 797d114643bc3b438d874da3cc1e881d91025fe1d95a7daa16241df075939b98dee4350fb71f170f6a64465471b9c7702cb4c99e879d448a16c1bba82af3880a
+    "@wix/sdk-runtime": ^1.0.0
+    "@wix/sdk-types": ^1.15.0
+  checksum: b8e91fca74238815767cab154874db2c1e5dd65b20037d68a443499bd84fd20bdf6498a7fa5db77ad1fecdf0c10b9c989aad8c0692093b23ee14c9ea8fc1f880
   languageName: node
   linkType: hard
 
@@ -3715,11 +3715,11 @@ __metadata:
   linkType: hard
 
 "@wix/redirects@npm:^1.0.0, @wix/redirects@npm:^1.0.13, @wix/redirects@npm:^1.0.70, @wix/redirects@npm:^1.0.83":
-  version: 1.0.97
-  resolution: "@wix/redirects@npm:1.0.97"
+  version: 1.0.106
+  resolution: "@wix/redirects@npm:1.0.106"
   dependencies:
-    "@wix/auto_sdk_redirects_redirects": 1.0.25
-  checksum: a6584da91e4af64d777145046bb35a407dc6965217ec06deca133c817b29a556499ae66c25192c4763588dca1f97916ecd92814bd62d2736dfe6a01dc46829df
+    "@wix/auto_sdk_redirects_redirects": 1.0.34
+  checksum: 75439faf9c73f862e440092c8aaf83e67fe243e7f7afdeda606bcc82126971981c7fae82080acfdcbfee6a7be1fc17b11124b2eddf16e9a5ff294228411a2784
   languageName: node
   linkType: hard
 
@@ -3842,7 +3842,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@wix/sdk-runtime@npm:^0.3.55, @wix/sdk-runtime@npm:^0.3.62":
+"@wix/sdk-runtime@npm:^0.3.62":
   version: 0.3.62
   resolution: "@wix/sdk-runtime@npm:0.3.62"
   dependencies:
@@ -3862,6 +3862,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/sdk-runtime@npm:^1.0.0":
+  version: 1.0.1
+  resolution: "@wix/sdk-runtime@npm:1.0.1"
+  dependencies:
+    "@wix/sdk-context": 0.0.1
+    "@wix/sdk-types": 1.16.0
+  checksum: 241fdf12b127bfdad659b18585d48895bfd0c5f78ac14f47d7514d12c9e2262ccceabdf63136e2b82101a55a8020b56ba37e01fb06ce279a527399ed7333d3c2
+  languageName: node
+  linkType: hard
+
 "@wix/sdk-types@npm:1.14.0, @wix/sdk-types@npm:^1.13.35, @wix/sdk-types@npm:^1.13.41":
   version: 1.14.0
   resolution: "@wix/sdk-types@npm:1.14.0"
@@ -3870,6 +3880,17 @@ __metadata:
     "@wix/monitoring-types": ^0.12.0
     type-fest: ^4.41.0
   checksum: 01500f0616d6437582c4655cf9e471e7fc22d385d1b05ef4316407559d27ad7392af1a897fd27d78e72701ebc037282888d72c2898b4e1b76f477854f7480377
+  languageName: node
+  linkType: hard
+
+"@wix/sdk-types@npm:1.16.0, @wix/sdk-types@npm:^1.15.0":
+  version: 1.16.0
+  resolution: "@wix/sdk-types@npm:1.16.0"
+  dependencies:
+    "@wix/error-handler-types": ^1.19.0
+    "@wix/monitoring-types": ^0.12.0
+    type-fest: ^4.41.0
+  checksum: 01d514a79862b102bac5fc52e27c37c90bfa8a66af33f7f4f12a5366cb6b2ca364d63fc599063344e5175c8cbcc915a773718a192ab9d063460abfe60a99e549
   languageName: node
   linkType: hard
 
